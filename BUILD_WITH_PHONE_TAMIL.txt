@@ -1,0 +1,24 @@
+ANDROID PHONE-ONLY CLOUD BUILD GUIDE
+====================================
+
+இந்த project-ல் GitHub Actions workflow சேர்க்கப்பட்டுள்ளது. GitHub cloud-ல்
+APK build செய்யலாம். இதற்கு GitHub account தேவை; password அல்லது OTP-ஐ
+யாரிடமும் பகிர வேண்டாம்.
+
+1. Android phone-ல் Chrome திறந்து github.com சென்று உன் account-ல் sign in செய்.
+2. New repository உருவாக்கு: shaj-ai-video-studio
+3. Repository-ல் Add file > Upload files தேர்வு செய்.
+4. இந்த ZIP-ஐ முதலில் extract செய்ய வேண்டும். ZIP-ஐ நேரடியாக upload செய்யாதே.
+   Extract செய்ய முடியாவிட்டால் Files app-ல் ZIP-ஐ tap செய்து unzip செய்.
+5. Extract செய்த project உள்ள files/folders அனைத்தையும் repository root-க்கு upload செய்.
+   .github folder-ஐயும் சேர்க்க வேண்டும்.
+6. Commit changes செய்.
+7. Repository > Actions > Build SHAJ AI Video Studio APK > Run workflow.
+8. Build வெற்றி பெற்றதும் workflow run-ஐத் திறந்து Artifacts பகுதியில்
+   SHAJ-AI-Video-Studio-debug-APK download செய்.
+9. ZIP artifact-ஐ unzip செய்து app-debug.apk-ஐத் திற. Android கேட்டால் அந்த
+   browser/files app-க்கு Install unknown apps அனுமதி கொடு. பாதுகாப்பு எச்சரிக்கையை
+   கவனமாகப் படித்து, நீ உருவாக்கிய build என்பதை உறுதிப்படுத்திய பிறகே install செய்.
+
+குறிப்பு: இது DEBUG APK; Play Store-க்கு upload செய்ய வேண்டிய signed release AAB அல்ல.
+மேலும், இந்த starter build-ல் உண்மையான AI video generation backend இணைக்கப்படவில்லை.
